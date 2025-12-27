@@ -8,3 +8,4 @@ gold
 sword
 block
 potion
+iron
